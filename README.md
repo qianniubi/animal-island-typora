@@ -19,43 +19,6 @@
 
 ---
 
-## 📁 File Structure
-
-```
-animal-island-typora/
-├── animal-island.css          # Main theme stylesheet
-└── animal-island/
-    ├── cursor/
-    │   ├── cursor-icon.png    # Custom game-style pointer cursor
-    │   └── select-cursor.svg  # Text selection cursor
-    ├── dividers/
-    │   ├── wave-yellow.svg    # HR wave decoration
-    │   ├── divider-line-brown.svg
-    │   ├── divider-line-teal.svg
-    │   ├── divider-line-white.png
-    │   └── divider-line-yellow.svg
-    ├── footer/
-    │   ├── footer-tree.webp   # Forest silhouette at writing area bottom
-    │   └── footer-sea.svg     # Sea decoration
-    └── icons/
-        ├── icon-leaf.png      # Leaf icon used in H1, H2, blockquotes
-        ├── icon-camera.svg
-        ├── icon-chat.svg
-        ├── icon-critterpedia.svg
-        ├── icon-design.svg
-        ├── icon-diy.svg
-        ├── icon-helicopter.svg
-        ├── icon-leaf.png
-        ├── icon-map.svg
-        ├── icon-miles.svg
-        ├── icon-shopping.svg
-        ├── icon-variant.svg
-        ├── location.svg
-        ├── page.svg
-        └── wifi.svg
-```
-
----
 
 ## 🚀 Installation
 
